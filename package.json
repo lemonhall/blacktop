@@ -4,7 +4,7 @@
   "private": false,
   "type": "module",
   "description": "Server-authoritative online motorcycle-brawl racer on Cloudflare Workers + Durable Objects",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=20"
   },
